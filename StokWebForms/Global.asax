@@ -1,0 +1,1 @@
+﻿<%@ Application Codebehind="Global.asax.cs" Inherits="StokWebForms.Global_asax" Language="C#" %>
